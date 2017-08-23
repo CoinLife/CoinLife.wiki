@@ -6,6 +6,7 @@
 * [bitFlyer](https://bitflyer.jp/)
 
 ## ECサイト
+* [Bitcoinmall](https://bitcoinmall.jp/)
 * [Purse](https://purse.io/)
 
 ## コンテンツ
