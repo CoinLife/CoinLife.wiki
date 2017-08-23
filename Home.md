@@ -6,6 +6,7 @@
 * [bitFlyer](https://bitflyer.jp/)
 
 ## ECサイト
+* [Purse](https://purse.io/)
 
 ## コンテンツ
 
