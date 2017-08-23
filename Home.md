@@ -12,3 +12,6 @@
 ## コンテンツ
 
 ## コミュニケーション
+
+## リンク集
+* https://jpbitcoin.com/shops
