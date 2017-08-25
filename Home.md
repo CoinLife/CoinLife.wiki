@@ -15,6 +15,7 @@
 ## コンテンツ
 
 ## コミュニケーション
+* [仮想通貨＠2ch掲示板](https://fate.2ch.net/cryptocoin/)
 
 ## リンク集
 * https://jpbitcoin.com/shops
