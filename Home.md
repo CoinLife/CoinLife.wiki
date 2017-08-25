@@ -5,6 +5,9 @@
 * [coincheck](https://coincheck.com/ja/)
 * [bitFlyer](https://bitflyer.jp/)
 
+## 交換所
+* [changelly](https://changelly.com/)
+
 ## ECサイト
 * [Bitcoinmall](https://bitcoinmall.jp/)
 * [Purse](https://purse.io/)
