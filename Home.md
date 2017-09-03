@@ -17,6 +17,7 @@
 
 ## エスクロー
 * [OpenBazaar](https://www.openbazaar.org/)
+* [LocalBitcoins](https://localbitcoins.net/)
 
 ## コンテンツ
 
