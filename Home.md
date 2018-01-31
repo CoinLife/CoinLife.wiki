@@ -20,6 +20,8 @@
 * [LocalBitcoins](https://localbitcoins.net/)
 
 ## コンテンツ
+* [Bitrefill](https://www.bitrefill.com/)
+* [Njalla](https://njal.la/)
 
 ## コミュニケーション
 * [仮想通貨＠2ch掲示板](https://fate.2ch.net/cryptocoin/)
