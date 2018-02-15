@@ -26,5 +26,8 @@
 ## コミュニケーション
 * [仮想通貨＠2ch掲示板](https://fate.2ch.net/cryptocoin/)
 
+## 学習
+* [Bitcoin ClockUpMemo](http://bitcoin.clock-up.jp/)
+
 ## リンク集
 * https://jpbitcoin.com/shops
