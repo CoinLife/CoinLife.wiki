@@ -10,6 +10,8 @@
 
 ## 交換所
 * [changelly](https://changelly.com/)
+* [ShapeShift](http://shapeshift.io/)
+* [changeNOW](https://changenow.io)
 
 ## ECサイト
 * [Bitcoinmall](https://bitcoinmall.jp/)
