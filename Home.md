@@ -31,6 +31,7 @@
 
 ## 学習
 * [Bitcoin ClockUpMemo](http://bitcoin.clock-up.jp/)
+* [Programming The Blockchain in C# 日本語](https://programmingblockchain.gitbooks.io/programmingblockchain-japanese/content/)
 
 ## リンク集
 * https://jpbitcoin.com/shops
