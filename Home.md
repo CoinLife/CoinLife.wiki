@@ -1,5 +1,6 @@
 ## ニュースソース
 * [ビットコインニュース](http://btcnews.jp/)
+* [CoinKoyomi](https://coinotaku.com/calendar/)
 
 ## 財布
 * [BLOCKCHAIN.INFO](https://blockchain.info/)
