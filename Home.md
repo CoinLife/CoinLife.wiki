@@ -2,7 +2,7 @@
 * [ビットコインニュース](http://btcnews.jp/)
 
 ## 財布
-* [BLOCKCHAIN](https://blockchain.info/)
+* [BLOCKCHAIN.INFO](https://blockchain.info/)
 
 ## 取引所
 * [coincheck](https://coincheck.com/ja/)
